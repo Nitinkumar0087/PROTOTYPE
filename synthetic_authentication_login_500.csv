@@ -1,0 +1,501 @@
+event_id,user_id,timestamp,login_hour,device_type,country,ip_address,failed_attempts,new_device,ip_change,geo_distance_from_last_login_km,hours_since_previous_login,account_age_days,is_suspicious,threat_type,explanation_hint
+EVT0362,U075,2026-01-11 16:48:00,11,iPhone,India,192.0.2.82,0,0,0,0.0,15.6,175,0,None,Normal-pattern login
+EVT0074,U002,2026-03-14 10:04:00,9,iPhone,India,192.0.2.82,2,0,0,0.0,7.0,1754,0,None,Normal-pattern login
+EVT0375,U067,2026-02-24 04:03:00,9,Linux_PC,India,192.0.2.57,0,0,1,17.1,3.1,140,0,None,Normal-pattern login
+EVT0156,U060,2026-03-22 23:37:00,7,Android_Phone,India,192.0.2.31,0,0,0,0.0,10.2,2120,0,None,Normal-pattern login
+EVT0105,U041,2026-02-18 23:17:00,13,iPhone,India,192.0.2.75,1,1,0,0.0,13.6,618,0,None,Normal-pattern login
+EVT0395,U030,2026-01-11 13:12:00,11,Linux_PC,India,192.0.2.70,0,0,0,0.0,67.6,695,0,None,Normal-pattern login
+EVT0378,U009,2026-03-22 06:08:00,10,Android_Phone,India,192.0.2.59,0,1,0,0.0,3.9,752,0,None,Normal-pattern login
+EVT0125,U019,2026-02-18 00:13:00,9,Windows_Laptop,United Kingdom,192.0.2.23,0,0,1,4.7,9.3,639,0,None,Normal-pattern login
+EVT0069,U032,2026-01-02 10:07:00,6,Linux_PC,India,192.0.2.89,0,1,0,0.0,9.2,1375,0,None,Normal-pattern login
+EVT0451,U034,2026-01-07 22:59:00,0,Android_Phone,India,198.51.100.190,1,0,0,0.0,8.0,502,1,Unusual login hour,login at unusual hour
+EVT0010,U045,2026-03-12 14:22:00,9,Linux_PC,India,192.0.2.15,0,0,0,0.0,3.7,375,0,None,Normal-pattern login
+EVT0195,U039,2026-02-20 02:49:00,6,Windows_Laptop,Singapore,192.0.2.25,0,0,1,52.1,20.7,1481,0,None,Normal-pattern login
+EVT0407,U041,2026-03-14 04:48:00,11,Windows_Laptop,United States,192.0.2.52,0,0,0,0.0,3.7,1950,0,None,Normal-pattern login
+EVT0085,U001,2026-02-18 00:04:00,12,Android_Phone,India,192.0.2.43,0,0,0,0.0,8.8,2026,0,None,Normal-pattern login
+EVT0372,U058,2026-02-01 10:01:00,9,Windows_Laptop,India,192.0.2.53,0,0,0,0.0,17.5,965,0,None,Normal-pattern login
+EVT0389,U065,2026-02-19 07:07:00,9,Linux_PC,United States,192.0.2.77,2,0,0,0.0,5.2,1926,0,None,Normal-pattern login
+EVT0496,U007,2026-03-23 21:24:00,3,Linux_PC,India,198.51.100.153,1,0,0,0.0,8.0,1740,1,Unusual login hour,login at unusual hour
+EVT0031,U035,2026-03-29 13:50:00,9,Android_Phone,India,192.0.2.65,2,0,0,0.0,26.1,2118,0,None,Normal-pattern login
+EVT0317,U054,2026-03-20 17:52:00,7,Windows_Laptop,India,192.0.2.50,0,0,1,69.8,2.0,1842,0,None,Normal-pattern login
+EVT0409,U018,2026-01-02 16:23:00,13,iPhone,India,192.0.2.10,1,0,0,0.0,21.9,2403,0,None,Normal-pattern login
+EVT0491,U059,2026-01-04 11:46:00,4,Mac_Laptop,India,198.51.100.65,1,0,0,0.0,8.0,1450,1,Unusual login hour,login at unusual hour
+EVT0492,U007,2026-02-18 06:15:00,22,Windows_Laptop,Germany,198.51.100.82,1,1,1,450.0,3.0,1676,1,New device and IP change,login at unusual hour; new device; IP/network change
+EVT0281,U014,2026-01-07 17:26:00,10,Mac_Laptop,India,192.0.2.89,2,0,0,0.0,8.8,1550,0,None,Normal-pattern login
+EVT0357,U066,2026-03-18 21:02:00,10,Windows_Laptop,India,192.0.2.34,0,0,0,0.0,8.1,2156,0,None,Normal-pattern login
+EVT0077,U032,2026-01-21 01:19:00,8,Android_Phone,India,192.0.2.66,2,0,0,0.0,15.5,946,0,None,Normal-pattern login
+EVT0462,U068,2026-01-23 23:41:00,23,iPhone,Singapore,198.51.100.206,1,1,1,450.0,3.0,717,1,New device and IP change,login at unusual hour; new device; IP/network change
+EVT0498,U065,2026-02-17 15:26:00,14,iPhone,India,198.51.100.205,6,0,0,0.0,1.0,1351,1,Repeated failed attempts,repeated failed attempts
+EVT0212,U042,2026-01-18 17:19:00,13,Linux_PC,India,192.0.2.21,0,0,1,8.3,7.8,1485,0,None,Normal-pattern login
+EVT0102,U043,2026-03-29 00:32:00,9,Windows_Laptop,India,192.0.2.43,0,0,1,3.0,8.9,311,0,None,Normal-pattern login
+EVT0335,U042,2026-01-19 19:24:00,10,Linux_PC,India,192.0.2.16,0,0,0,0.0,8.7,1898,0,None,Normal-pattern login
+EVT0476,U074,2026-03-14 06:43:00,1,iPhone,India,198.51.100.168,1,0,0,0.0,8.0,371,1,Unusual login hour,login at unusual hour
+EVT0337,U011,2026-03-23 16:24:00,12,Android_Phone,India,192.0.2.64,0,0,0,0.0,6.9,695,0,None,Normal-pattern login
+EVT0441,U079,2026-01-07 09:11:00,12,iPhone,India,192.0.2.17,0,1,0,0.0,9.3,1040,0,None,Normal-pattern login
+EVT0174,U044,2026-01-03 02:41:00,7,Android_Phone,United States,192.0.2.45,0,0,0,0.0,3.2,1952,0,None,Normal-pattern login
+EVT0003,U012,2026-02-06 13:12:00,12,Linux_PC,India,192.0.2.13,1,0,0,0.0,3.7,257,0,None,Normal-pattern login
+EVT0334,U059,2026-01-11 02:43:00,10,Android_Phone,India,192.0.2.49,0,0,0,0.0,4.7,1157,0,None,Normal-pattern login
+EVT0410,U011,2026-02-23 13:20:00,9,Windows_Laptop,India,192.0.2.29,2,0,0,0.0,5.9,2164,0,None,Normal-pattern login
+EVT0071,U067,2026-01-23 11:10:00,11,Android_Phone,Germany,192.0.2.36,0,0,0,0.0,8.6,2026,0,None,Normal-pattern login
+EVT0210,U052,2026-02-06 10:43:00,12,Android_Phone,India,192.0.2.73,0,0,1,8.1,2.9,1454,0,None,Normal-pattern login
+EVT0064,U008,2026-01-31 08:39:00,11,Linux_PC,India,192.0.2.17,0,0,0,0.0,6.6,698,0,None,Normal-pattern login
+EVT0385,U066,2026-02-08 04:17:00,14,Android_Phone,India,192.0.2.49,0,0,0,0.0,7.5,802,0,None,Normal-pattern login
+EVT0094,U021,2026-01-27 14:50:00,9,Mac_Laptop,United States,192.0.2.13,1,0,0,0.0,1.9,1248,0,None,Normal-pattern login
+EVT0486,U007,2026-01-17 06:09:00,0,Android_Phone,India,198.51.100.108,1,0,0,0.0,8.0,420,1,Unusual login hour,login at unusual hour
+EVT0186,U077,2026-03-30 14:34:00,11,Android_Phone,Singapore,192.0.2.34,0,0,0,0.0,8.1,1983,0,None,Normal-pattern login
+EVT0034,U039,2026-01-23 00:29:00,14,Linux_PC,India,192.0.2.29,2,0,1,55.1,22.7,408,0,None,Normal-pattern login
+EVT0078,U070,2026-01-09 14:07:00,9,Android_Phone,India,192.0.2.77,0,0,1,12.6,9.9,1162,0,None,Normal-pattern login
+EVT0001,U015,2026-02-09 07:18:00,11,Windows_Laptop,India,192.0.2.41,2,0,0,0.0,1.6,1330,0,None,Normal-pattern login
+EVT0012,U011,2026-02-20 15:53:00,12,Linux_PC,India,192.0.2.89,0,0,0,0.0,6.3,1108,0,None,Normal-pattern login
+EVT0416,U074,2026-03-03 19:18:00,12,Mac_Laptop,India,192.0.2.47,1,0,1,26.5,5.3,714,0,None,Normal-pattern login
+EVT0023,U059,2026-01-17 02:23:00,11,Mac_Laptop,India,192.0.2.41,0,0,0,0.0,3.5,2474,0,None,Normal-pattern login
+EVT0073,U039,2026-03-29 00:29:00,6,iPhone,India,192.0.2.19,0,0,0,0.0,4.3,1682,0,None,Normal-pattern login
+EVT0183,U025,2026-02-03 06:33:00,12,Android_Phone,India,192.0.2.78,0,0,0,0.0,10.6,361,0,None,Normal-pattern login
+EVT0132,U058,2026-01-29 22:05:00,11,Android_Phone,India,192.0.2.45,1,0,0,0.0,4.7,885,0,None,Normal-pattern login
+EVT0411,U071,2026-03-12 18:47:00,13,Linux_PC,India,192.0.2.24,0,0,0,0.0,39.9,2299,0,None,Normal-pattern login
+EVT0194,U074,2026-03-12 01:11:00,10,Windows_Laptop,India,192.0.2.82,1,0,0,0.0,6.1,2063,0,None,Normal-pattern login
+EVT0056,U060,2026-03-24 19:18:00,14,Mac_Laptop,United States,192.0.2.19,0,0,0,0.0,10.5,1352,0,None,Normal-pattern login
+EVT0149,U049,2026-02-01 06:38:00,10,Android_Phone,India,192.0.2.51,0,0,1,2.2,4.6,1153,0,None,Normal-pattern login
+EVT0019,U035,2026-03-08 15:44:00,12,Linux_PC,India,192.0.2.51,0,0,0,0.0,5.6,345,0,None,Normal-pattern login
+EVT0205,U034,2026-01-31 22:30:00,9,Linux_PC,India,192.0.2.35,0,0,0,0.0,2.8,773,0,None,Normal-pattern login
+EVT0079,U002,2026-02-07 23:40:00,13,Linux_PC,India,192.0.2.23,0,0,0,0.0,5.7,1123,0,None,Normal-pattern login
+EVT0495,U052,2026-02-06 20:26:00,3,Android_Phone,Germany,198.51.100.21,5,1,1,900.0,2.0,1597,1,Multiple risk signals,login at unusual hour; new device; IP/network change; large geographic change; repeated failed attempts
+EVT0263,U033,2026-03-11 05:35:00,8,iPhone,United States,192.0.2.35,0,0,1,7.3,13.7,587,0,None,Normal-pattern login
+EVT0324,U037,2026-02-25 15:49:00,9,Linux_PC,India,192.0.2.23,0,0,0,0.0,3.1,409,0,None,Normal-pattern login
+EVT0484,U041,2026-03-19 19:31:00,3,Mac_Laptop,United States,198.51.100.129,1,1,1,1800.0,2.0,727,1,Unusual geographic movement,login at unusual hour; new device; IP/network change; large geographic change
+EVT0080,U018,2026-03-26 23:41:00,11,Android_Phone,India,192.0.2.23,1,0,0,0.0,38.9,1027,0,None,Normal-pattern login
+EVT0040,U069,2026-01-03 13:41:00,11,Mac_Laptop,India,192.0.2.70,2,0,0,0.0,8.9,291,0,None,Normal-pattern login
+EVT0452,U079,2026-01-28 09:32:00,4,Android_Phone,United Kingdom,198.51.100.187,1,1,1,450.0,3.0,506,1,New device and IP change,login at unusual hour; new device; IP/network change
+EVT0047,U010,2026-02-18 23:00:00,10,Windows_Laptop,India,192.0.2.14,0,0,0,0.0,8.9,2082,0,None,Normal-pattern login
+EVT0239,U045,2026-03-26 07:06:00,9,Android_Phone,India,192.0.2.79,0,0,0,0.0,12.9,929,0,None,Normal-pattern login
+EVT0392,U024,2026-03-04 00:03:00,9,Linux_PC,India,192.0.2.31,0,0,0,0.0,10.3,935,0,None,Normal-pattern login
+EVT0353,U059,2026-03-14 05:30:00,12,Android_Phone,India,192.0.2.23,0,0,0,0.0,10.7,197,0,None,Normal-pattern login
+EVT0342,U029,2026-03-29 17:39:00,10,iPhone,Singapore,192.0.2.17,1,0,0,0.0,11.6,2153,0,None,Normal-pattern login
+EVT0278,U051,2026-01-11 22:32:00,7,Linux_PC,India,192.0.2.60,1,0,0,0.0,6.4,1278,0,None,Normal-pattern login
+EVT0291,U047,2026-03-16 20:15:00,9,Windows_Laptop,Singapore,192.0.2.57,0,0,0,0.0,17.1,492,0,None,Normal-pattern login
+EVT0318,U033,2026-01-05 11:16:00,13,Android_Phone,Germany,192.0.2.70,0,0,0,0.0,9.1,75,0,None,Normal-pattern login
+EVT0305,U058,2026-03-29 08:17:00,10,Android_Phone,India,192.0.2.23,0,0,1,24.3,5.3,745,0,None,Normal-pattern login
+EVT0269,U025,2026-02-17 17:06:00,7,Linux_PC,India,192.0.2.27,0,0,1,22.8,9.6,630,0,None,Normal-pattern login
+EVT0070,U011,2026-01-11 06:52:00,6,iPhone,India,192.0.2.82,1,0,1,6.9,13.6,731,0,None,Normal-pattern login
+EVT0456,U038,2026-01-31 06:58:00,4,Android_Phone,India,198.51.100.227,1,0,0,0.0,8.0,1011,1,Unusual login hour,login at unusual hour
+EVT0466,U024,2026-03-18 04:43:00,4,Mac_Laptop,India,198.51.100.120,1,0,0,0.0,8.0,1571,1,Unusual login hour,login at unusual hour
+EVT0155,U061,2026-01-05 05:13:00,10,Windows_Laptop,India,192.0.2.37,0,1,0,0.0,38.4,605,0,None,Normal-pattern login
+EVT0083,U065,2026-02-13 06:54:00,9,iPhone,India,192.0.2.16,0,0,0,0.0,3.4,896,0,None,Normal-pattern login
+EVT0478,U039,2026-01-24 10:53:00,18,iPhone,India,198.51.100.72,6,0,0,0.0,1.0,1416,1,Repeated failed attempts,repeated failed attempts
+EVT0173,U063,2026-01-30 13:44:00,10,Mac_Laptop,India,192.0.2.43,1,0,0,0.0,13.5,783,0,None,Normal-pattern login
+EVT0322,U072,2026-03-25 23:52:00,10,Android_Phone,India,192.0.2.62,0,0,1,18.2,10.5,2381,0,None,Normal-pattern login
+EVT0091,U046,2026-03-25 03:59:00,8,Mac_Laptop,India,192.0.2.23,2,0,1,5.0,6.3,1272,0,None,Normal-pattern login
+EVT0181,U055,2026-02-26 16:39:00,10,Linux_PC,India,192.0.2.68,0,0,0,0.0,8.3,1595,0,None,Normal-pattern login
+EVT0415,U077,2026-03-09 12:53:00,8,Linux_PC,India,192.0.2.75,1,0,0,0.0,5.5,1579,0,None,Normal-pattern login
+EVT0313,U068,2026-03-04 04:26:00,11,Android_Phone,India,192.0.2.87,0,0,0,0.0,4.2,2018,0,None,Normal-pattern login
+EVT0279,U002,2026-03-14 04:04:00,8,Android_Phone,India,192.0.2.68,0,0,1,10.0,2.1,862,0,None,Normal-pattern login
+EVT0382,U017,2026-02-24 04:02:00,11,Linux_PC,India,192.0.2.20,1,0,1,12.6,13.9,224,0,None,Normal-pattern login
+EVT0473,U020,2026-01-04 09:15:00,17,Mac_Laptop,India,198.51.100.178,6,0,0,0.0,1.0,674,1,Repeated failed attempts,repeated failed attempts
+EVT0363,U080,2026-01-27 20:57:00,9,Android_Phone,United States,192.0.2.50,0,0,0,0.0,3.8,1017,0,None,Normal-pattern login
+EVT0325,U074,2026-02-17 11:30:00,12,Linux_PC,India,192.0.2.71,0,0,1,4.0,13.3,961,0,None,Normal-pattern login
+EVT0432,U043,2026-02-07 08:11:00,9,Android_Phone,India,192.0.2.57,1,0,0,0.0,5.8,1891,0,None,Normal-pattern login
+EVT0348,U010,2026-03-14 22:59:00,9,iPhone,United States,192.0.2.15,0,0,0,0.0,2.3,1784,0,None,Normal-pattern login
+EVT0087,U072,2026-03-16 07:16:00,11,Windows_Laptop,India,192.0.2.29,0,0,1,24.5,15.6,194,0,None,Normal-pattern login
+EVT0076,U034,2026-01-18 16:58:00,9,Mac_Laptop,Germany,192.0.2.18,0,0,0,0.0,10.1,2451,0,None,Normal-pattern login
+EVT0439,U055,2026-01-27 03:32:00,10,Mac_Laptop,India,192.0.2.54,2,0,0,0.0,7.9,868,0,None,Normal-pattern login
+EVT0016,U047,2026-01-15 20:20:00,10,Mac_Laptop,India,192.0.2.36,0,0,0,0.0,6.8,1749,0,None,Normal-pattern login
+EVT0250,U063,2026-02-11 16:58:00,7,Linux_PC,India,192.0.2.18,0,0,0,0.0,7.3,353,0,None,Normal-pattern login
+EVT0434,U044,2026-03-16 01:36:00,6,Mac_Laptop,India,192.0.2.73,0,0,0,0.0,14.5,699,0,None,Normal-pattern login
+EVT0020,U008,2026-02-11 08:28:00,6,Mac_Laptop,United States,192.0.2.50,1,0,0,0.0,2.3,1460,0,None,Normal-pattern login
+EVT0323,U046,2026-03-13 08:58:00,8,iPhone,United States,192.0.2.16,0,0,0,0.0,19.1,2347,0,None,Normal-pattern login
+EVT0333,U012,2026-03-04 00:27:00,9,Linux_PC,India,192.0.2.63,0,0,0,0.0,13.7,1906,0,None,Normal-pattern login
+EVT0057,U057,2026-03-11 07:10:00,12,Linux_PC,India,192.0.2.79,0,0,0,0.0,16.3,116,0,None,Normal-pattern login
+EVT0302,U031,2026-01-07 19:11:00,10,Linux_PC,India,192.0.2.32,0,0,0,0.0,19.5,2306,0,None,Normal-pattern login
+EVT0230,U060,2026-01-05 09:26:00,11,Windows_Laptop,India,192.0.2.29,2,0,1,74.6,5.5,320,0,None,Normal-pattern login
+EVT0332,U073,2026-01-05 14:19:00,11,iPhone,India,192.0.2.13,0,0,0,0.0,6.1,1119,0,None,Normal-pattern login
+EVT0133,U067,2026-01-28 11:14:00,7,iPhone,India,192.0.2.45,1,0,0,0.0,9.1,395,0,None,Normal-pattern login
+EVT0138,U043,2026-01-22 03:33:00,12,Linux_PC,India,192.0.2.17,0,0,0,0.0,9.7,1538,0,None,Normal-pattern login
+EVT0424,U031,2026-02-15 06:26:00,10,Windows_Laptop,India,192.0.2.52,0,0,1,26.8,16.6,734,0,None,Normal-pattern login
+EVT0336,U020,2026-02-01 08:50:00,8,Mac_Laptop,India,192.0.2.16,0,1,0,0.0,8.9,1963,0,None,Normal-pattern login
+EVT0026,U018,2026-02-21 18:55:00,6,Linux_PC,India,192.0.2.16,2,0,0,0.0,4.5,848,0,None,Normal-pattern login
+EVT0465,U017,2026-01-24 05:26:00,22,Linux_PC,Germany,198.51.100.173,5,1,1,900.0,2.0,1484,1,Multiple risk signals,login at unusual hour; new device; IP/network change; large geographic change; repeated failed attempts
+EVT0282,U072,2026-03-21 03:09:00,11,Android_Phone,United Kingdom,192.0.2.38,0,1,0,0.0,8.2,975,0,None,Normal-pattern login
+EVT0248,U044,2026-02-08 20:50:00,10,Linux_PC,India,192.0.2.20,1,0,1,22.4,4.1,1588,0,None,Normal-pattern login
+EVT0238,U063,2026-03-30 03:35:00,11,Mac_Laptop,India,192.0.2.71,0,1,0,0.0,19.0,2342,0,None,Normal-pattern login
+EVT0118,U066,2026-02-20 20:49:00,11,iPhone,India,192.0.2.31,0,0,0,0.0,20.1,1112,0,None,Normal-pattern login
+EVT0043,U040,2026-03-26 07:45:00,10,iPhone,Singapore,192.0.2.57,2,0,0,0.0,4.8,323,0,None,Normal-pattern login
+EVT0221,U033,2026-03-28 22:15:00,7,Android_Phone,India,192.0.2.61,2,0,0,0.0,1.0,992,0,None,Normal-pattern login
+EVT0177,U072,2026-01-29 00:39:00,6,Mac_Laptop,India,192.0.2.72,0,0,0,0.0,19.1,1313,0,None,Normal-pattern login
+EVT0321,U017,2026-01-13 21:44:00,11,Linux_PC,India,192.0.2.81,1,1,0,0.0,17.4,1533,0,None,Normal-pattern login
+EVT0154,U003,2026-03-19 00:10:00,9,Linux_PC,India,192.0.2.26,1,0,0,0.0,10.1,761,0,None,Normal-pattern login
+EVT0232,U054,2026-03-29 12:30:00,12,iPhone,Singapore,192.0.2.41,0,1,0,0.0,21.4,736,0,None,Normal-pattern login
+EVT0228,U031,2026-02-28 23:36:00,16,Mac_Laptop,India,192.0.2.11,0,0,0,0.0,10.5,1089,0,None,Normal-pattern login
+EVT0418,U074,2026-01-22 06:42:00,7,iPhone,India,192.0.2.20,0,0,0,0.0,4.0,589,0,None,Normal-pattern login
+EVT0204,U037,2026-03-22 20:08:00,11,iPhone,India,192.0.2.39,2,0,0,0.0,16.5,2228,0,None,Normal-pattern login
+EVT0127,U060,2026-01-09 10:00:00,10,Windows_Laptop,India,192.0.2.25,0,0,1,33.4,1.2,1204,0,None,Normal-pattern login
+EVT0330,U004,2026-02-17 03:21:00,8,Mac_Laptop,India,192.0.2.49,1,0,0,0.0,4.6,2383,0,None,Normal-pattern login
+EVT0032,U021,2026-03-22 12:06:00,10,iPhone,India,192.0.2.43,0,0,0,0.0,5.3,810,0,None,Normal-pattern login
+EVT0114,U023,2026-01-02 22:09:00,8,Linux_PC,India,192.0.2.61,2,0,0,0.0,1.9,877,0,None,Normal-pattern login
+EVT0471,U036,2026-03-06 00:19:00,4,Mac_Laptop,India,198.51.100.170,1,0,0,0.0,8.0,604,1,Unusual login hour,login at unusual hour
+EVT0272,U012,2026-03-24 00:25:00,9,Android_Phone,India,192.0.2.63,0,0,0,0.0,7.9,707,0,None,Normal-pattern login
+EVT0141,U046,2026-03-01 12:00:00,9,Android_Phone,India,192.0.2.63,0,0,1,20.6,5.0,1714,0,None,Normal-pattern login
+EVT0058,U002,2026-01-19 13:11:00,12,Windows_Laptop,United Kingdom,192.0.2.40,2,0,1,31.9,13.3,356,0,None,Normal-pattern login
+EVT0193,U015,2026-02-16 05:39:00,11,Windows_Laptop,India,192.0.2.19,0,0,0,0.0,4.1,2131,0,None,Normal-pattern login
+EVT0025,U055,2026-01-26 03:49:00,11,Linux_PC,India,192.0.2.38,0,0,0,0.0,10.3,427,0,None,Normal-pattern login
+EVT0018,U069,2026-03-28 21:41:00,11,Mac_Laptop,India,192.0.2.58,0,1,0,0.0,5.6,686,0,None,Normal-pattern login
+EVT0266,U003,2026-03-12 03:42:00,11,iPhone,India,192.0.2.82,1,0,0,0.0,7.6,2092,0,None,Normal-pattern login
+EVT0067,U011,2026-01-25 17:17:00,12,Mac_Laptop,India,192.0.2.18,2,0,0,0.0,1.5,1211,0,None,Normal-pattern login
+EVT0209,U037,2026-03-28 23:16:00,7,iPhone,India,192.0.2.48,1,0,1,23.6,3.6,548,0,None,Normal-pattern login
+EVT0480,U021,2026-03-31 10:02:00,23,iPhone,United States,198.51.100.116,5,1,1,900.0,2.0,195,1,Multiple risk signals,login at unusual hour; new device; IP/network change; large geographic change; repeated failed attempts
+EVT0095,U023,2026-02-20 09:20:00,8,Android_Phone,India,192.0.2.62,0,0,0,0.0,6.5,1546,0,None,Normal-pattern login
+EVT0254,U006,2026-03-05 18:51:00,9,Android_Phone,India,192.0.2.47,0,0,0,0.0,13.1,1962,0,None,Normal-pattern login
+EVT0267,U007,2026-03-21 19:11:00,12,Linux_PC,India,192.0.2.46,0,0,1,13.2,4.2,376,0,None,Normal-pattern login
+EVT0024,U072,2026-02-22 15:05:00,7,Linux_PC,India,192.0.2.84,0,1,0,0.0,3.3,86,0,None,Normal-pattern login
+EVT0223,U060,2026-01-12 22:08:00,6,iPhone,India,192.0.2.76,0,0,0,0.0,4.3,200,0,None,Normal-pattern login
+EVT0262,U045,2026-01-25 11:03:00,13,Linux_PC,India,192.0.2.64,0,0,1,26.8,2.1,881,0,None,Normal-pattern login
+EVT0427,U024,2026-02-27 23:07:00,10,Mac_Laptop,India,192.0.2.68,1,0,0,0.0,11.5,421,0,None,Normal-pattern login
+EVT0006,U054,2026-03-03 19:23:00,15,Mac_Laptop,India,192.0.2.45,0,0,1,28.4,6.7,834,0,None,Normal-pattern login
+EVT0117,U060,2026-01-28 07:20:00,8,iPhone,India,192.0.2.37,0,0,0,0.0,49.7,179,0,None,Normal-pattern login
+EVT0046,U071,2026-02-23 19:58:00,11,Mac_Laptop,India,192.0.2.10,0,0,1,32.6,5.5,796,0,None,Normal-pattern login
+EVT0017,U035,2026-02-24 23:32:00,9,Windows_Laptop,India,192.0.2.31,0,0,0,0.0,2.6,867,0,None,Normal-pattern login
+EVT0463,U074,2026-03-02 09:58:00,14,Windows_Laptop,India,198.51.100.42,6,0,0,0.0,1.0,826,1,Repeated failed attempts,repeated failed attempts
+EVT0358,U045,2026-03-22 18:29:00,12,Android_Phone,India,192.0.2.28,1,0,0,0.0,7.8,1271,0,None,Normal-pattern login
+EVT0004,U012,2026-02-20 05:54:00,8,Mac_Laptop,India,192.0.2.87,0,0,1,6.7,6.5,1590,0,None,Normal-pattern login
+EVT0219,U053,2026-03-18 21:55:00,10,iPhone,India,192.0.2.61,0,0,0,0.0,5.2,1103,0,None,Normal-pattern login
+EVT0406,U050,2026-01-05 17:59:00,10,Windows_Laptop,India,192.0.2.13,1,0,0,0.0,16.2,1475,0,None,Normal-pattern login
+EVT0061,U050,2026-02-13 04:00:00,13,Android_Phone,United Kingdom,192.0.2.68,0,0,0,0.0,7.8,2302,0,None,Normal-pattern login
+EVT0111,U039,2026-03-03 02:01:00,8,Linux_PC,India,192.0.2.62,0,0,0,0.0,12.9,1347,0,None,Normal-pattern login
+EVT0319,U009,2026-02-17 07:37:00,8,Windows_Laptop,United States,192.0.2.21,1,0,0,0.0,16.8,2165,0,None,Normal-pattern login
+EVT0429,U006,2026-02-24 12:18:00,12,Android_Phone,Germany,192.0.2.75,0,0,0,0.0,4.8,524,0,None,Normal-pattern login
+EVT0030,U002,2026-03-15 01:49:00,8,Windows_Laptop,India,192.0.2.78,0,0,1,14.9,10.6,748,0,None,Normal-pattern login
+EVT0438,U042,2026-02-08 21:45:00,8,Android_Phone,India,192.0.2.87,0,0,0,0.0,16.0,2062,0,None,Normal-pattern login
+EVT0472,U065,2026-01-19 03:15:00,3,Mac_Laptop,United States,198.51.100.161,1,1,1,450.0,3.0,1114,1,New device and IP change,login at unusual hour; new device; IP/network change
+EVT0027,U015,2026-01-02 05:25:00,10,Mac_Laptop,India,192.0.2.64,2,0,1,3.9,5.0,323,0,None,Normal-pattern login
+EVT0008,U036,2026-03-17 05:40:00,11,Mac_Laptop,India,192.0.2.53,2,0,0,0.0,8.8,742,0,None,Normal-pattern login
+EVT0454,U023,2026-01-04 00:14:00,1,iPhone,Singapore,198.51.100.32,1,1,1,1800.0,2.0,1722,1,Unusual geographic movement,login at unusual hour; new device; IP/network change; large geographic change
+EVT0109,U047,2026-01-24 06:02:00,9,iPhone,India,192.0.2.52,0,0,0,0.0,26.8,1955,0,None,Normal-pattern login
+EVT0038,U031,2026-03-08 20:12:00,10,Windows_Laptop,India,192.0.2.82,0,0,0,0.0,5.7,2321,0,None,Normal-pattern login
+EVT0158,U021,2026-02-18 02:38:00,13,Android_Phone,India,192.0.2.13,0,1,0,0.0,8.1,428,0,None,Normal-pattern login
+EVT0490,U003,2026-03-27 11:15:00,3,Windows_Laptop,Singapore,198.51.100.110,5,1,1,900.0,2.0,458,1,Multiple risk signals,login at unusual hour; new device; IP/network change; large geographic change; repeated failed attempts
+EVT0119,U011,2026-03-02 18:38:00,9,Android_Phone,India,192.0.2.89,2,0,0,0.0,5.0,452,0,None,Normal-pattern login
+EVT0115,U071,2026-03-30 13:54:00,10,Windows_Laptop,India,192.0.2.36,0,0,0,0.0,1.9,1414,0,None,Normal-pattern login
+EVT0176,U011,2026-03-03 01:25:00,11,Mac_Laptop,India,192.0.2.72,2,0,0,0.0,5.5,1368,0,None,Normal-pattern login
+EVT0374,U032,2026-02-11 14:05:00,14,iPhone,Singapore,192.0.2.77,0,0,0,0.0,6.8,342,0,None,Normal-pattern login
+EVT0182,U035,2026-01-27 08:55:00,10,Android_Phone,India,192.0.2.25,0,0,0,0.0,5.1,1042,0,None,Normal-pattern login
+EVT0145,U022,2026-03-14 18:46:00,14,iPhone,United Kingdom,192.0.2.89,1,0,0,0.0,8.2,1577,0,None,Normal-pattern login
+EVT0370,U058,2026-02-03 11:37:00,11,Linux_PC,India,192.0.2.51,2,0,0,0.0,7.6,179,0,None,Normal-pattern login
+EVT0391,U017,2026-01-27 11:35:00,12,Linux_PC,India,192.0.2.30,0,0,0,0.0,11.0,2299,0,None,Normal-pattern login
+EVT0196,U072,2026-01-24 12:05:00,10,iPhone,India,192.0.2.89,0,0,0,0.0,1.2,1883,0,None,Normal-pattern login
+EVT0405,U007,2026-03-04 12:45:00,12,iPhone,India,192.0.2.40,0,0,0,0.0,2.9,173,0,None,Normal-pattern login
+EVT0276,U038,2026-03-10 17:31:00,10,Android_Phone,India,192.0.2.69,0,0,0,0.0,16.1,2348,0,None,Normal-pattern login
+EVT0455,U045,2026-03-28 20:52:00,23,Windows_Laptop,Germany,198.51.100.150,5,1,1,900.0,2.0,460,1,Multiple risk signals,login at unusual hour; new device; IP/network change; large geographic change; repeated failed attempts
+EVT0142,U069,2026-01-19 07:00:00,7,Linux_PC,India,192.0.2.38,2,0,0,0.0,7.6,1841,0,None,Normal-pattern login
+EVT0366,U065,2026-03-20 20:40:00,11,Windows_Laptop,India,192.0.2.67,2,0,1,7.4,3.1,246,0,None,Normal-pattern login
+EVT0068,U031,2026-02-23 06:38:00,9,iPhone,India,192.0.2.82,0,0,0,0.0,2.7,1152,0,None,Normal-pattern login
+EVT0211,U057,2026-03-13 20:47:00,10,Windows_Laptop,India,192.0.2.65,0,0,0,0.0,11.7,565,0,None,Normal-pattern login
+EVT0169,U035,2026-03-31 02:09:00,11,Android_Phone,United States,192.0.2.21,2,0,0,0.0,2.4,745,0,None,Normal-pattern login
+EVT0494,U014,2026-02-21 09:15:00,22,iPhone,United States,198.51.100.44,1,1,1,1800.0,2.0,1765,1,Unusual geographic movement,login at unusual hour; new device; IP/network change; large geographic change
+EVT0376,U037,2026-01-04 14:41:00,10,iPhone,India,192.0.2.53,0,0,0,0.0,10.9,2155,0,None,Normal-pattern login
+EVT0401,U014,2026-03-18 21:36:00,9,Linux_PC,United States,192.0.2.46,2,0,0,0.0,6.1,1885,0,None,Normal-pattern login
+EVT0273,U023,2026-03-26 00:41:00,9,Mac_Laptop,India,192.0.2.79,0,0,0,0.0,9.6,661,0,None,Normal-pattern login
+EVT0110,U080,2026-03-19 03:13:00,9,Android_Phone,India,192.0.2.25,0,0,0,0.0,6.3,1010,0,None,Normal-pattern login
+EVT0249,U043,2026-02-26 22:50:00,8,Linux_PC,India,192.0.2.50,1,0,0,0.0,2.6,1239,0,None,Normal-pattern login
+EVT0146,U069,2026-01-30 01:19:00,17,Windows_Laptop,United Kingdom,192.0.2.85,0,0,0,0.0,5.5,1040,0,None,Normal-pattern login
+EVT0093,U080,2026-01-23 07:13:00,9,Mac_Laptop,United Kingdom,192.0.2.40,2,0,0,0.0,2.1,505,0,None,Normal-pattern login
+EVT0153,U006,2026-03-09 04:47:00,6,Windows_Laptop,Germany,192.0.2.35,0,0,1,9.7,5.8,293,0,None,Normal-pattern login
+EVT0368,U010,2026-01-07 09:03:00,11,Windows_Laptop,India,192.0.2.74,0,0,0,0.0,1.7,867,0,None,Normal-pattern login
+EVT0468,U022,2026-01-15 16:56:00,12,Mac_Laptop,India,198.51.100.92,6,0,0,0.0,1.0,792,1,Repeated failed attempts,repeated failed attempts
+EVT0084,U012,2026-02-21 06:04:00,9,iPhone,United States,192.0.2.15,0,0,0,0.0,5.6,1641,0,None,Normal-pattern login
+EVT0246,U002,2026-01-21 20:24:00,10,Mac_Laptop,India,192.0.2.29,0,0,0,0.0,5.8,2454,0,None,Normal-pattern login
+EVT0166,U059,2026-02-27 20:16:00,10,Mac_Laptop,India,192.0.2.76,0,0,1,36.8,5.9,723,0,None,Normal-pattern login
+EVT0164,U065,2026-02-12 12:31:00,11,Android_Phone,India,192.0.2.63,1,0,1,51.7,44.4,873,0,None,Normal-pattern login
+EVT0200,U027,2026-01-27 08:25:00,7,Mac_Laptop,India,192.0.2.20,1,0,0,0.0,31.2,1390,0,None,Normal-pattern login
+EVT0229,U071,2026-02-13 09:37:00,9,iPhone,India,192.0.2.24,2,0,1,6.3,6.8,990,0,None,Normal-pattern login
+EVT0075,U013,2026-01-09 01:48:00,13,Windows_Laptop,India,192.0.2.74,2,0,0,0.0,2.3,160,0,None,Normal-pattern login
+EVT0479,U039,2026-01-09 17:29:00,23,iPhone,Singapore,198.51.100.28,1,1,1,1800.0,2.0,1154,1,Unusual geographic movement,login at unusual hour; new device; IP/network change; large geographic change
+EVT0359,U031,2026-03-11 08:15:00,10,Windows_Laptop,India,192.0.2.35,0,0,0,0.0,10.4,1223,0,None,Normal-pattern login
+EVT0251,U031,2026-03-08 06:04:00,6,Android_Phone,Singapore,192.0.2.21,0,0,1,1.7,28.9,1006,0,None,Normal-pattern login
+EVT0120,U043,2026-02-20 22:17:00,13,Windows_Laptop,India,192.0.2.40,0,0,0,0.0,6.1,2389,0,None,Normal-pattern login
+EVT0311,U009,2026-02-09 00:59:00,9,Mac_Laptop,India,192.0.2.84,0,0,0,0.0,2.6,169,0,None,Normal-pattern login
+EVT0300,U017,2026-03-09 04:40:00,9,Linux_PC,India,192.0.2.32,2,0,0,0.0,18.1,1197,0,None,Normal-pattern login
+EVT0256,U068,2026-01-23 00:24:00,10,iPhone,India,192.0.2.33,0,0,0,0.0,11.5,703,0,None,Normal-pattern login
+EVT0355,U011,2026-02-10 10:16:00,6,iPhone,United States,192.0.2.53,1,0,1,6.4,5.9,1855,0,None,Normal-pattern login
+EVT0400,U007,2026-03-26 04:59:00,13,iPhone,United States,192.0.2.80,0,0,1,108.1,18.1,1059,0,None,Normal-pattern login
+EVT0226,U037,2026-02-17 08:03:00,7,iPhone,United States,192.0.2.72,0,0,0,0.0,3.1,495,0,None,Normal-pattern login
+EVT0354,U032,2026-03-11 03:52:00,11,iPhone,India,192.0.2.77,0,0,1,32.8,3.9,1102,0,None,Normal-pattern login
+EVT0235,U009,2026-03-11 02:43:00,13,Android_Phone,India,192.0.2.63,0,0,0,0.0,6.5,721,0,None,Normal-pattern login
+EVT0383,U040,2026-03-16 12:58:00,11,Linux_PC,India,192.0.2.52,0,1,0,0.0,10.3,2383,0,None,Normal-pattern login
+EVT0275,U022,2026-01-07 20:33:00,12,Android_Phone,United Kingdom,192.0.2.71,0,0,1,41.5,3.8,1358,0,None,Normal-pattern login
+EVT0037,U015,2026-02-07 20:47:00,8,Android_Phone,United States,192.0.2.49,0,0,0,0.0,15.4,238,0,None,Normal-pattern login
+EVT0197,U029,2026-02-28 17:08:00,6,Linux_PC,India,192.0.2.66,1,0,0,0.0,10.8,863,0,None,Normal-pattern login
+EVT0140,U003,2026-02-08 01:37:00,10,Linux_PC,India,192.0.2.10,0,0,0,0.0,4.9,1996,0,None,Normal-pattern login
+EVT0365,U039,2026-03-06 11:49:00,8,Android_Phone,India,192.0.2.55,0,1,0,0.0,11.7,806,0,None,Normal-pattern login
+EVT0245,U013,2026-01-10 05:49:00,9,iPhone,India,192.0.2.68,0,0,1,6.9,2.4,624,0,None,Normal-pattern login
+EVT0440,U058,2026-03-07 23:31:00,11,Windows_Laptop,India,192.0.2.55,0,1,0,0.0,10.8,2120,0,None,Normal-pattern login
+EVT0287,U070,2026-02-07 04:35:00,7,iPhone,India,192.0.2.29,1,0,0,0.0,1.8,1036,0,None,Normal-pattern login
+EVT0060,U052,2026-03-12 18:28:00,8,Windows_Laptop,India,192.0.2.10,0,0,1,6.8,4.4,655,0,None,Normal-pattern login
+EVT0112,U042,2026-04-01 05:17:00,10,iPhone,India,192.0.2.80,0,0,0,0.0,1.9,367,0,None,Normal-pattern login
+EVT0090,U040,2026-02-05 05:44:00,10,Android_Phone,United Kingdom,192.0.2.15,1,0,0,0.0,12.6,546,0,None,Normal-pattern login
+EVT0437,U070,2026-03-17 07:56:00,11,Android_Phone,India,192.0.2.20,2,0,0,0.0,10.0,486,0,None,Normal-pattern login
+EVT0007,U001,2026-02-21 03:19:00,8,Mac_Laptop,India,192.0.2.53,1,0,0,0.0,11.4,1926,0,None,Normal-pattern login
+EVT0361,U023,2026-01-28 15:11:00,12,iPhone,India,192.0.2.82,0,0,0,0.0,5.7,2351,0,None,Normal-pattern login
+EVT0347,U065,2026-03-28 01:29:00,7,Linux_PC,United States,192.0.2.55,0,0,0,0.0,7.7,762,0,None,Normal-pattern login
+EVT0339,U028,2026-01-18 10:33:00,7,Linux_PC,India,192.0.2.65,0,0,1,45.2,2.7,403,0,None,Normal-pattern login
+EVT0159,U040,2026-01-26 17:35:00,9,Linux_PC,India,192.0.2.58,0,0,0,0.0,10.3,2068,0,None,Normal-pattern login
+EVT0151,U033,2026-01-13 12:29:00,6,Windows_Laptop,India,192.0.2.79,0,0,0,0.0,7.2,1938,0,None,Normal-pattern login
+EVT0178,U058,2026-02-06 07:18:00,9,Windows_Laptop,India,192.0.2.38,0,0,0,0.0,16.3,1018,0,None,Normal-pattern login
+EVT0394,U057,2026-03-20 19:44:00,13,Linux_PC,India,192.0.2.67,0,0,0,0.0,2.1,1743,0,None,Normal-pattern login
+EVT0185,U036,2026-01-03 17:01:00,8,Linux_PC,Singapore,192.0.2.77,0,0,0,0.0,4.6,745,0,None,Normal-pattern login
+EVT0450,U024,2026-02-12 11:45:00,10,iPhone,India,192.0.2.81,0,0,0,0.0,50.1,450,0,None,Normal-pattern login
+EVT0011,U059,2026-01-08 11:03:00,12,Linux_PC,India,192.0.2.58,1,0,0,0.0,11.8,253,0,None,Normal-pattern login
+EVT0381,U045,2026-01-09 15:34:00,6,Android_Phone,Germany,192.0.2.60,0,0,0,0.0,9.0,753,0,None,Normal-pattern login
+EVT0104,U005,2026-02-14 09:45:00,12,Windows_Laptop,India,192.0.2.54,0,0,0,0.0,4.7,2445,0,None,Normal-pattern login
+EVT0082,U027,2026-02-27 10:47:00,11,Android_Phone,India,192.0.2.43,2,0,0,0.0,3.0,567,0,None,Normal-pattern login
+EVT0039,U011,2026-01-29 13:40:00,12,Windows_Laptop,India,192.0.2.18,2,0,0,0.0,4.2,1262,0,None,Normal-pattern login
+EVT0315,U071,2026-02-26 17:47:00,13,Mac_Laptop,India,192.0.2.39,2,0,0,0.0,6.3,1497,0,None,Normal-pattern login
+EVT0168,U062,2026-02-11 19:58:00,9,iPhone,India,192.0.2.85,0,1,0,0.0,2.2,1197,0,None,Normal-pattern login
+EVT0470,U033,2026-03-23 05:28:00,3,Mac_Laptop,United States,198.51.100.172,5,1,1,900.0,2.0,15,1,Multiple risk signals,login at unusual hour; new device; IP/network change; large geographic change; repeated failed attempts
+EVT0297,U027,2026-01-31 20:41:00,9,Linux_PC,India,192.0.2.39,0,0,0,0.0,45.3,413,0,None,Normal-pattern login
+EVT0475,U006,2026-02-23 17:43:00,1,Linux_PC,United States,198.51.100.77,5,1,1,900.0,2.0,925,1,Multiple risk signals,login at unusual hour; new device; IP/network change; large geographic change; repeated failed attempts
+EVT0199,U073,2026-03-28 02:25:00,10,Linux_PC,India,192.0.2.22,2,0,1,1.9,5.5,2368,0,None,Normal-pattern login
+EVT0298,U043,2026-02-26 10:51:00,10,Mac_Laptop,India,192.0.2.86,0,0,0,0.0,3.2,1696,0,None,Normal-pattern login
+EVT0417,U055,2026-03-03 18:25:00,10,Windows_Laptop,India,192.0.2.40,0,0,0,0.0,1.6,1764,0,None,Normal-pattern login
+EVT0147,U073,2026-01-31 18:09:00,9,Windows_Laptop,India,192.0.2.64,0,0,0,0.0,7.5,850,0,None,Normal-pattern login
+EVT0393,U057,2026-03-11 06:05:00,13,Windows_Laptop,India,192.0.2.40,0,0,0,0.0,11.2,2021,0,None,Normal-pattern login
+EVT0148,U018,2026-01-15 23:48:00,11,iPhone,India,192.0.2.43,0,0,0,0.0,2.3,2388,0,None,Normal-pattern login
+EVT0448,U018,2026-03-21 03:35:00,13,Linux_PC,India,192.0.2.50,0,0,1,10.7,12.6,439,0,None,Normal-pattern login
+EVT0288,U054,2026-01-03 18:42:00,8,Windows_Laptop,United States,192.0.2.88,0,0,0,0.0,8.9,1599,0,None,Normal-pattern login
+EVT0124,U025,2026-01-01 11:35:00,12,iPhone,India,192.0.2.41,0,0,1,2.8,12.8,33,0,None,Normal-pattern login
+EVT0369,U050,2026-02-06 12:47:00,8,iPhone,India,192.0.2.15,2,0,0,0.0,5.1,2348,0,None,Normal-pattern login
+EVT0097,U049,2026-02-03 14:54:00,11,Windows_Laptop,United States,192.0.2.38,0,1,1,6.1,2.7,1469,0,None,Normal-pattern login
+EVT0144,U004,2026-01-10 17:58:00,9,iPhone,India,192.0.2.61,2,0,1,53.8,5.6,2001,0,None,Normal-pattern login
+EVT0240,U049,2026-03-24 10:53:00,11,iPhone,Germany,192.0.2.34,1,0,0,0.0,44.0,528,0,None,Normal-pattern login
+EVT0443,U004,2026-02-21 00:07:00,13,Mac_Laptop,United States,192.0.2.66,1,0,0,0.0,14.3,1855,0,None,Normal-pattern login
+EVT0098,U026,2026-02-15 05:26:00,9,iPhone,India,192.0.2.39,0,1,0,0.0,7.7,1014,0,None,Normal-pattern login
+EVT0408,U019,2026-01-10 10:34:00,11,Mac_Laptop,India,192.0.2.70,2,0,0,0.0,3.6,2186,0,None,Normal-pattern login
+EVT0123,U079,2026-03-30 06:37:00,8,Windows_Laptop,India,192.0.2.83,0,0,0,0.0,12.4,404,0,None,Normal-pattern login
+EVT0184,U024,2026-03-17 20:36:00,10,Mac_Laptop,India,192.0.2.71,0,0,0,0.0,2.1,315,0,None,Normal-pattern login
+EVT0203,U061,2026-03-18 07:39:00,12,Android_Phone,India,192.0.2.46,0,0,0,0.0,2.5,1507,0,None,Normal-pattern login
+EVT0247,U010,2026-03-14 10:21:00,9,iPhone,India,192.0.2.43,1,0,0,0.0,5.4,2261,0,None,Normal-pattern login
+EVT0306,U058,2026-03-10 16:49:00,6,Linux_PC,India,192.0.2.88,2,0,1,0.4,7.3,1265,0,None,Normal-pattern login
+EVT0299,U001,2026-02-09 11:59:00,8,Android_Phone,United States,192.0.2.28,0,0,0,0.0,3.5,2086,0,None,Normal-pattern login
+EVT0352,U042,2026-01-30 20:18:00,11,Mac_Laptop,India,192.0.2.89,0,0,0,0.0,16.7,529,0,None,Normal-pattern login
+EVT0387,U025,2026-01-30 13:40:00,12,Mac_Laptop,Singapore,192.0.2.29,0,0,0,0.0,19.3,2372,0,None,Normal-pattern login
+EVT0396,U025,2026-01-05 08:56:00,12,Android_Phone,India,192.0.2.83,2,0,0,0.0,1.4,1492,0,None,Normal-pattern login
+EVT0285,U039,2026-03-15 23:25:00,9,iPhone,India,192.0.2.40,2,0,0,0.0,6.6,1058,0,None,Normal-pattern login
+EVT0126,U055,2026-03-26 01:37:00,7,Mac_Laptop,India,192.0.2.76,2,0,0,0.0,11.5,1787,0,None,Normal-pattern login
+EVT0303,U034,2026-02-23 08:10:00,12,Windows_Laptop,India,192.0.2.63,0,0,0,0.0,2.0,1480,0,None,Normal-pattern login
+EVT0224,U047,2026-01-26 22:17:00,11,Linux_PC,India,192.0.2.66,0,0,1,1.6,4.0,89,0,None,Normal-pattern login
+EVT0419,U068,2026-03-15 01:33:00,9,Android_Phone,India,192.0.2.77,0,0,0,0.0,5.1,1102,0,None,Normal-pattern login
+EVT0220,U071,2026-03-12 01:48:00,6,Windows_Laptop,India,192.0.2.50,0,1,0,0.0,4.4,2414,0,None,Normal-pattern login
+EVT0130,U079,2026-03-25 00:35:00,8,Linux_PC,India,192.0.2.80,2,0,0,0.0,3.5,2462,0,None,Normal-pattern login
+EVT0421,U071,2026-01-14 05:30:00,8,Windows_Laptop,India,192.0.2.70,0,0,0,0.0,6.7,811,0,None,Normal-pattern login
+EVT0290,U028,2026-03-15 09:23:00,6,iPhone,India,192.0.2.40,0,1,0,0.0,8.2,378,0,None,Normal-pattern login
+EVT0445,U047,2026-01-12 06:32:00,9,iPhone,Germany,192.0.2.14,0,0,0,0.0,27.8,192,0,None,Normal-pattern login
+EVT0377,U077,2026-03-05 17:48:00,8,Windows_Laptop,India,192.0.2.52,1,0,0,0.0,3.2,1252,0,None,Normal-pattern login
+EVT0292,U070,2026-01-12 03:26:00,9,Android_Phone,India,192.0.2.45,0,0,1,4.6,7.8,212,0,None,Normal-pattern login
+EVT0356,U029,2026-03-14 06:19:00,13,Android_Phone,India,192.0.2.19,0,0,1,23.1,15.3,271,0,None,Normal-pattern login
+EVT0295,U003,2026-03-28 02:17:00,11,Windows_Laptop,India,192.0.2.41,1,0,0,0.0,4.7,2207,0,None,Normal-pattern login
+EVT0397,U057,2026-01-19 01:44:00,10,iPhone,India,192.0.2.58,2,0,0,0.0,4.2,1274,0,None,Normal-pattern login
+EVT0341,U063,2026-02-19 15:13:00,10,Linux_PC,India,192.0.2.15,0,1,0,0.0,7.5,2467,0,None,Normal-pattern login
+EVT0113,U017,2026-01-21 02:06:00,10,Mac_Laptop,India,192.0.2.58,0,0,1,63.6,11.8,1400,0,None,Normal-pattern login
+EVT0180,U048,2026-01-31 09:40:00,8,iPhone,India,192.0.2.54,2,0,1,24.1,6.3,2311,0,None,Normal-pattern login
+EVT0308,U008,2026-02-27 20:17:00,6,iPhone,United States,192.0.2.64,0,0,1,5.0,14.7,533,0,None,Normal-pattern login
+EVT0433,U056,2026-03-13 03:03:00,14,iPhone,India,192.0.2.59,0,0,0,0.0,6.8,2305,0,None,Normal-pattern login
+EVT0488,U074,2026-03-11 16:57:00,13,Android_Phone,India,198.51.100.58,6,0,0,0.0,1.0,999,1,Repeated failed attempts,repeated failed attempts
+EVT0482,U041,2026-02-18 08:29:00,22,Android_Phone,United Kingdom,198.51.100.197,1,1,1,450.0,3.0,358,1,New device and IP change,login at unusual hour; new device; IP/network change
+EVT0423,U003,2026-02-25 17:43:00,12,Android_Phone,India,192.0.2.54,0,0,0,0.0,17.7,628,0,None,Normal-pattern login
+EVT0234,U077,2026-03-27 05:42:00,10,Linux_PC,India,192.0.2.27,0,0,0,0.0,9.3,1377,0,None,Normal-pattern login
+EVT0312,U071,2026-01-21 20:11:00,10,Android_Phone,India,192.0.2.86,0,0,0,0.0,4.4,82,0,None,Normal-pattern login
+EVT0165,U063,2026-03-16 19:01:00,10,Windows_Laptop,India,192.0.2.56,0,1,0,0.0,3.3,739,0,None,Normal-pattern login
+EVT0137,U020,2026-03-30 05:41:00,11,Mac_Laptop,India,192.0.2.62,2,0,0,0.0,16.4,415,0,None,Normal-pattern login
+EVT0198,U039,2026-01-17 04:47:00,12,Linux_PC,Singapore,192.0.2.49,0,1,1,20.6,12.9,1014,0,None,Normal-pattern login
+EVT0259,U019,2026-03-06 06:39:00,12,Mac_Laptop,India,192.0.2.42,0,0,0,0.0,12.1,1245,0,None,Normal-pattern login
+EVT0233,U059,2026-02-19 00:06:00,13,Linux_PC,India,192.0.2.34,1,1,0,0.0,10.2,924,0,None,Normal-pattern login
+EVT0116,U056,2026-01-30 14:44:00,11,Linux_PC,India,192.0.2.51,2,0,0,0.0,9.2,1863,0,None,Normal-pattern login
+EVT0121,U040,2026-03-08 20:46:00,12,Mac_Laptop,India,192.0.2.28,0,0,1,0.1,3.6,681,0,None,Normal-pattern login
+EVT0350,U041,2026-02-25 12:18:00,10,Linux_PC,India,192.0.2.61,0,0,1,1.9,6.0,683,0,None,Normal-pattern login
+EVT0225,U007,2026-03-13 11:29:00,9,Mac_Laptop,India,192.0.2.26,0,0,0,0.0,16.0,2403,0,None,Normal-pattern login
+EVT0403,U019,2026-03-21 11:12:00,9,iPhone,India,192.0.2.38,0,0,0,0.0,12.8,500,0,None,Normal-pattern login
+EVT0398,U065,2026-01-12 11:40:00,12,Linux_PC,India,192.0.2.30,0,0,0,0.0,8.7,1986,0,None,Normal-pattern login
+EVT0128,U059,2026-01-23 01:56:00,13,Mac_Laptop,India,192.0.2.77,1,0,0,0.0,15.6,2128,0,None,Normal-pattern login
+EVT0286,U069,2026-03-27 09:31:00,9,Mac_Laptop,India,192.0.2.57,0,0,0,0.0,4.8,666,0,None,Normal-pattern login
+EVT0412,U037,2026-03-27 07:21:00,10,Mac_Laptop,India,192.0.2.16,2,0,0,0.0,3.3,291,0,None,Normal-pattern login
+EVT0108,U067,2026-03-19 13:33:00,10,Linux_PC,India,192.0.2.35,0,0,0,0.0,4.8,1702,0,None,Normal-pattern login
+EVT0371,U078,2026-03-05 00:27:00,10,iPhone,India,192.0.2.17,0,0,0,0.0,6.2,633,0,None,Normal-pattern login
+EVT0326,U029,2026-01-21 02:17:00,9,Windows_Laptop,India,192.0.2.81,0,0,1,60.9,2.9,1843,0,None,Normal-pattern login
+EVT0134,U057,2026-02-23 18:40:00,10,Windows_Laptop,India,192.0.2.40,1,0,0,0.0,7.8,1741,0,None,Normal-pattern login
+EVT0453,U026,2026-03-16 18:55:00,15,Windows_Laptop,India,198.51.100.44,6,0,0,0.0,1.0,287,1,Repeated failed attempts,repeated failed attempts
+EVT0045,U029,2026-03-18 00:14:00,7,Windows_Laptop,India,192.0.2.85,1,0,0,0.0,2.9,1204,0,None,Normal-pattern login
+EVT0461,U009,2026-03-25 08:51:00,0,Android_Phone,India,198.51.100.111,1,0,0,0.0,8.0,1616,1,Unusual login hour,login at unusual hour
+EVT0066,U065,2026-03-08 00:07:00,8,Linux_PC,India,192.0.2.75,0,0,1,15.8,14.7,1957,0,None,Normal-pattern login
+EVT0284,U053,2026-03-16 23:55:00,9,Windows_Laptop,India,192.0.2.14,2,0,0,0.0,19.7,1788,0,None,Normal-pattern login
+EVT0086,U021,2026-03-08 15:17:00,10,iPhone,India,192.0.2.64,2,0,1,5.8,3.7,1273,0,None,Normal-pattern login
+EVT0243,U050,2026-03-15 01:15:00,8,Mac_Laptop,India,192.0.2.14,0,0,0,0.0,13.4,1796,0,None,Normal-pattern login
+EVT0187,U038,2026-03-06 07:29:00,9,Mac_Laptop,India,192.0.2.48,1,0,0,0.0,5.9,1280,0,None,Normal-pattern login
+EVT0384,U017,2026-01-07 08:40:00,11,Linux_PC,India,192.0.2.64,0,1,0,0.0,2.7,678,0,None,Normal-pattern login
+EVT0160,U051,2026-02-09 10:39:00,10,Mac_Laptop,India,192.0.2.41,0,0,0,0.0,27.6,2382,0,None,Normal-pattern login
+EVT0013,U047,2026-03-16 06:49:00,7,Linux_PC,India,192.0.2.18,0,0,0,0.0,8.3,1102,0,None,Normal-pattern login
+EVT0036,U001,2026-01-02 14:06:00,13,Linux_PC,India,192.0.2.12,0,0,0,0.0,7.1,1703,0,None,Normal-pattern login
+EVT0029,U060,2026-01-14 01:07:00,7,Linux_PC,India,192.0.2.80,0,0,0,0.0,3.8,1166,0,None,Normal-pattern login
+EVT0171,U073,2026-03-22 19:40:00,13,Linux_PC,India,192.0.2.53,0,0,0,0.0,8.1,1821,0,None,Normal-pattern login
+EVT0143,U063,2026-03-01 01:59:00,10,Mac_Laptop,India,192.0.2.72,1,0,0,0.0,25.8,1127,0,None,Normal-pattern login
+EVT0399,U026,2026-02-17 17:46:00,7,Linux_PC,India,192.0.2.42,0,0,0,0.0,19.4,1349,0,None,Normal-pattern login
+EVT0343,U001,2026-01-30 23:03:00,6,Mac_Laptop,India,192.0.2.37,0,1,0,0.0,5.0,1775,0,None,Normal-pattern login
+EVT0222,U066,2026-03-15 07:40:00,12,Windows_Laptop,India,192.0.2.79,0,0,0,0.0,19.8,2455,0,None,Normal-pattern login
+EVT0096,U032,2026-01-06 13:30:00,8,Android_Phone,India,192.0.2.23,2,0,0,0.0,11.5,865,0,None,Normal-pattern login
+EVT0052,U046,2026-03-12 11:40:00,10,iPhone,India,192.0.2.16,1,0,0,0.0,8.3,362,0,None,Normal-pattern login
+EVT0241,U031,2026-01-12 19:36:00,7,Linux_PC,India,192.0.2.62,0,0,1,90.7,16.1,2127,0,None,Normal-pattern login
+EVT0485,U058,2026-02-12 23:28:00,1,Mac_Laptop,Germany,198.51.100.46,5,1,1,900.0,2.0,1567,1,Multiple risk signals,login at unusual hour; new device; IP/network change; large geographic change; repeated failed attempts
+EVT0379,U037,2026-02-24 22:02:00,7,Android_Phone,India,192.0.2.87,0,0,0,0.0,2.1,1553,0,None,Normal-pattern login
+EVT0179,U052,2026-03-18 14:11:00,9,Mac_Laptop,India,192.0.2.84,2,0,1,38.3,8.0,2038,0,None,Normal-pattern login
+EVT0042,U055,2026-03-12 23:05:00,11,Mac_Laptop,United Kingdom,192.0.2.35,0,0,0,0.0,1.3,2078,0,None,Normal-pattern login
+EVT0499,U080,2026-02-21 08:54:00,22,Linux_PC,Germany,198.51.100.40,1,1,1,1800.0,2.0,1054,1,Unusual geographic movement,login at unusual hour; new device; IP/network change; large geographic change
+EVT0422,U006,2026-02-15 23:31:00,12,iPhone,Singapore,192.0.2.42,1,0,0,0.0,7.4,647,0,None,Normal-pattern login
+EVT0207,U035,2026-01-17 13:25:00,10,Mac_Laptop,India,192.0.2.31,0,0,1,5.0,9.4,2325,0,None,Normal-pattern login
+EVT0283,U009,2026-01-20 00:09:00,11,iPhone,United Kingdom,192.0.2.48,0,0,0,0.0,9.9,2339,0,None,Normal-pattern login
+EVT0255,U046,2026-01-26 05:59:00,7,Android_Phone,India,192.0.2.41,0,0,1,21.8,11.0,1806,0,None,Normal-pattern login
+EVT0413,U031,2026-03-14 11:02:00,10,iPhone,India,192.0.2.89,1,0,0,0.0,1.9,2256,0,None,Normal-pattern login
+EVT0005,U004,2026-02-03 02:02:00,9,Linux_PC,India,192.0.2.79,0,0,0,0.0,10.3,1866,0,None,Normal-pattern login
+EVT0257,U022,2026-03-23 09:43:00,12,Mac_Laptop,India,192.0.2.58,0,0,0,0.0,4.2,931,0,None,Normal-pattern login
+EVT0449,U036,2026-01-03 13:31:00,9,Mac_Laptop,Germany,192.0.2.13,0,0,0,0.0,3.4,83,0,None,Normal-pattern login
+EVT0101,U045,2026-03-14 13:58:00,10,Linux_PC,India,192.0.2.78,0,0,1,11.7,1.1,733,0,None,Normal-pattern login
+EVT0227,U016,2026-01-21 13:09:00,12,Windows_Laptop,Singapore,192.0.2.87,1,1,0,0.0,10.7,1468,0,None,Normal-pattern login
+EVT0430,U051,2026-02-10 22:21:00,11,Linux_PC,India,192.0.2.14,0,0,0,0.0,17.1,2236,0,None,Normal-pattern login
+EVT0214,U035,2026-03-01 14:54:00,8,Linux_PC,India,192.0.2.32,2,0,0,0.0,29.7,883,0,None,Normal-pattern login
+EVT0172,U004,2026-03-23 23:18:00,12,iPhone,United States,192.0.2.33,0,0,0,0.0,12.3,875,0,None,Normal-pattern login
+EVT0099,U029,2026-01-29 19:34:00,8,Windows_Laptop,India,192.0.2.61,0,0,0,0.0,4.4,1736,0,None,Normal-pattern login
+EVT0293,U025,2026-01-29 00:16:00,10,Windows_Laptop,Germany,192.0.2.68,0,0,1,1.8,15.4,444,0,None,Normal-pattern login
+EVT0216,U024,2026-03-10 07:57:00,10,Linux_PC,India,192.0.2.72,2,0,1,27.8,23.6,2320,0,None,Normal-pattern login
+EVT0062,U037,2026-03-14 06:22:00,14,iPhone,India,192.0.2.81,0,0,0,0.0,2.1,2330,0,None,Normal-pattern login
+EVT0048,U043,2026-01-06 03:18:00,11,Windows_Laptop,India,192.0.2.45,1,0,0,0.0,7.7,1002,0,None,Normal-pattern login
+EVT0033,U065,2026-03-08 15:05:00,12,Mac_Laptop,India,192.0.2.23,1,0,0,0.0,2.8,2370,0,None,Normal-pattern login
+EVT0268,U030,2026-02-05 21:42:00,6,Linux_PC,India,192.0.2.38,0,0,0,0.0,5.1,496,0,None,Normal-pattern login
+EVT0328,U029,2026-03-31 04:35:00,9,iPhone,United States,192.0.2.89,1,0,0,0.0,3.7,1695,0,None,Normal-pattern login
+EVT0201,U021,2026-03-26 02:52:00,9,Mac_Laptop,India,192.0.2.19,0,0,0,0.0,6.7,742,0,None,Normal-pattern login
+EVT0447,U048,2026-02-14 01:41:00,8,iPhone,India,192.0.2.83,0,1,0,0.0,7.1,179,0,None,Normal-pattern login
+EVT0028,U077,2026-01-26 15:27:00,11,Windows_Laptop,India,192.0.2.86,2,0,0,0.0,5.0,1928,0,None,Normal-pattern login
+EVT0425,U018,2026-02-25 16:49:00,11,Windows_Laptop,India,192.0.2.53,1,0,0,0.0,9.8,1701,0,None,Normal-pattern login
+EVT0231,U064,2026-03-06 01:02:00,9,Android_Phone,India,192.0.2.44,0,0,0,0.0,15.4,455,0,None,Normal-pattern login
+EVT0261,U037,2026-03-11 16:22:00,12,Linux_PC,India,192.0.2.66,2,0,1,11.6,8.9,1880,0,None,Normal-pattern login
+EVT0289,U053,2026-01-06 20:04:00,14,Android_Phone,India,192.0.2.57,0,0,0,0.0,6.5,2097,0,None,Normal-pattern login
+EVT0163,U069,2026-03-17 21:43:00,9,iPhone,India,192.0.2.18,2,0,0,0.0,0.4,946,0,None,Normal-pattern login
+EVT0426,U023,2026-02-24 16:31:00,9,iPhone,Singapore,192.0.2.71,1,0,0,0.0,14.1,276,0,None,Normal-pattern login
+EVT0139,U027,2026-03-11 00:18:00,11,iPhone,India,192.0.2.84,0,0,0,0.0,2.7,399,0,None,Normal-pattern login
+EVT0063,U063,2026-03-07 22:13:00,13,Mac_Laptop,India,192.0.2.37,0,0,0,0.0,14.2,1834,0,None,Normal-pattern login
+EVT0136,U011,2026-01-12 18:07:00,11,Mac_Laptop,India,192.0.2.59,0,0,1,13.2,2.7,1354,0,None,Normal-pattern login
+EVT0129,U072,2026-03-23 00:52:00,14,Linux_PC,India,192.0.2.66,1,0,0,0.0,7.5,643,0,None,Normal-pattern login
+EVT0477,U064,2026-01-06 11:20:00,23,Linux_PC,United States,198.51.100.84,1,1,1,450.0,3.0,1063,1,New device and IP change,login at unusual hour; new device; IP/network change
+EVT0009,U014,2026-03-14 01:10:00,11,Windows_Laptop,India,192.0.2.55,1,0,0,0.0,2.3,714,0,None,Normal-pattern login
+EVT0327,U048,2026-02-13 07:19:00,9,Windows_Laptop,India,192.0.2.83,2,0,0,0.0,2.8,1620,0,None,Normal-pattern login
+EVT0464,U058,2026-02-08 21:20:00,3,iPhone,United States,198.51.100.184,1,1,1,1800.0,2.0,344,1,Unusual geographic movement,login at unusual hour; new device; IP/network change; large geographic change
+EVT0065,U041,2026-01-09 02:19:00,10,Windows_Laptop,India,192.0.2.71,2,0,0,0.0,6.7,345,0,None,Normal-pattern login
+EVT0301,U015,2026-03-28 15:24:00,11,Windows_Laptop,India,192.0.2.55,0,0,0,0.0,23.8,326,0,None,Normal-pattern login
+EVT0015,U030,2026-01-10 21:16:00,9,Windows_Laptop,India,192.0.2.68,0,0,0,0.0,10.9,1801,0,None,Normal-pattern login
+EVT0157,U078,2026-03-21 10:38:00,11,Linux_PC,Germany,192.0.2.24,1,0,0,0.0,23.3,1351,0,None,Normal-pattern login
+EVT0041,U071,2026-01-17 15:58:00,16,Mac_Laptop,India,192.0.2.87,2,0,0,0.0,2.3,1596,0,None,Normal-pattern login
+EVT0380,U020,2026-01-05 05:15:00,10,Android_Phone,India,192.0.2.28,2,0,0,0.0,12.7,2373,0,None,Normal-pattern login
+EVT0469,U045,2026-02-16 22:21:00,23,Linux_PC,United Kingdom,198.51.100.239,1,1,1,1800.0,2.0,1786,1,Unusual geographic movement,login at unusual hour; new device; IP/network change; large geographic change
+EVT0404,U058,2026-03-28 11:03:00,6,Android_Phone,Germany,192.0.2.63,0,0,0,0.0,1.5,1109,0,None,Normal-pattern login
+EVT0217,U012,2026-03-25 06:03:00,9,iPhone,India,192.0.2.52,0,0,1,7.6,9.9,235,0,None,Normal-pattern login
+EVT0280,U048,2026-03-13 21:42:00,6,Android_Phone,India,192.0.2.57,1,1,0,0.0,3.1,2297,0,None,Normal-pattern login
+EVT0435,U048,2026-03-24 14:02:00,13,Linux_PC,India,192.0.2.20,2,0,1,50.1,18.3,2254,0,None,Normal-pattern login
+EVT0431,U025,2026-02-03 15:41:00,8,Android_Phone,India,192.0.2.16,0,1,0,0.0,10.9,1107,0,None,Normal-pattern login
+EVT0338,U063,2026-03-25 22:59:00,15,Linux_PC,India,192.0.2.44,0,0,0,0.0,9.0,1128,0,None,Normal-pattern login
+EVT0237,U037,2026-01-09 03:24:00,9,Android_Phone,United States,192.0.2.84,0,0,0,0.0,1.7,728,0,None,Normal-pattern login
+EVT0208,U040,2026-02-25 06:38:00,9,Linux_PC,India,192.0.2.82,0,0,1,2.0,1.2,2326,0,None,Normal-pattern login
+EVT0213,U030,2026-03-08 01:52:00,9,Linux_PC,India,192.0.2.12,0,0,1,38.1,3.9,749,0,None,Normal-pattern login
+EVT0296,U017,2026-03-11 04:27:00,9,Linux_PC,India,192.0.2.80,0,1,0,0.0,4.4,1731,0,None,Normal-pattern login
+EVT0458,U026,2026-02-06 16:58:00,9,Mac_Laptop,India,198.51.100.70,6,0,0,0.0,1.0,34,1,Repeated failed attempts,repeated failed attempts
+EVT0252,U056,2026-01-27 13:16:00,11,Windows_Laptop,India,192.0.2.22,1,0,1,5.6,2.5,1908,0,None,Normal-pattern login
+EVT0489,U066,2026-03-31 10:28:00,2,iPhone,Singapore,198.51.100.137,1,1,1,1800.0,2.0,75,1,Unusual geographic movement,login at unusual hour; new device; IP/network change; large geographic change
+EVT0487,U032,2026-03-12 00:46:00,22,Mac_Laptop,Singapore,198.51.100.218,1,1,1,450.0,3.0,381,1,New device and IP change,login at unusual hour; new device; IP/network change
+EVT0304,U068,2026-01-01 09:13:00,11,Windows_Laptop,India,192.0.2.70,0,0,0,0.0,5.7,1841,0,None,Normal-pattern login
+EVT0351,U054,2026-03-24 10:53:00,10,Android_Phone,India,192.0.2.12,0,0,0,0.0,1.3,873,0,None,Normal-pattern login
+EVT0270,U013,2026-03-25 10:25:00,13,Windows_Laptop,India,192.0.2.66,0,0,0,0.0,20.3,1893,0,None,Normal-pattern login
+EVT0202,U021,2026-02-08 00:17:00,10,Windows_Laptop,India,192.0.2.86,0,0,1,22.6,2.6,1416,0,None,Normal-pattern login
+EVT0162,U016,2026-01-12 00:56:00,10,Linux_PC,India,192.0.2.54,2,0,0,0.0,9.3,1532,0,None,Normal-pattern login
+EVT0044,U057,2026-02-04 00:14:00,12,Linux_PC,India,192.0.2.41,2,0,0,0.0,40.6,2172,0,None,Normal-pattern login
+EVT0218,U042,2026-01-03 17:18:00,13,Windows_Laptop,United States,192.0.2.52,0,0,1,16.6,2.6,1256,0,None,Normal-pattern login
+EVT0402,U011,2026-03-11 05:05:00,14,Mac_Laptop,India,192.0.2.75,2,0,1,6.6,6.9,1822,0,None,Normal-pattern login
+EVT0191,U037,2026-02-05 20:29:00,8,iPhone,India,192.0.2.53,0,0,0,0.0,5.9,443,0,None,Normal-pattern login
+EVT0310,U010,2026-02-20 19:16:00,10,Windows_Laptop,India,192.0.2.28,0,0,0,0.0,3.6,1038,0,None,Normal-pattern login
+EVT0260,U059,2026-02-06 23:54:00,11,Android_Phone,India,192.0.2.69,0,0,0,0.0,3.4,2096,0,None,Normal-pattern login
+EVT0106,U015,2026-01-04 15:51:00,6,iPhone,United Kingdom,192.0.2.34,0,0,0,0.0,2.4,299,0,None,Normal-pattern login
+EVT0054,U014,2026-01-13 21:53:00,6,Mac_Laptop,India,192.0.2.78,0,0,0,0.0,14.7,604,0,None,Normal-pattern login
+EVT0390,U005,2026-02-08 16:41:00,9,Android_Phone,United States,192.0.2.89,0,1,0,0.0,9.1,1266,0,None,Normal-pattern login
+EVT0002,U029,2026-03-30 03:20:00,10,Mac_Laptop,India,192.0.2.79,0,0,0,0.0,14.9,346,0,None,Normal-pattern login
+EVT0442,U010,2026-02-21 05:24:00,12,iPhone,India,192.0.2.30,0,0,0,0.0,8.7,2106,0,None,Normal-pattern login
+EVT0483,U052,2026-01-20 12:21:00,13,Mac_Laptop,India,198.51.100.204,6,0,0,0.0,1.0,1531,1,Repeated failed attempts,repeated failed attempts
+EVT0050,U074,2026-02-07 19:07:00,8,iPhone,India,192.0.2.70,2,0,0,0.0,19.2,1323,0,None,Normal-pattern login
+EVT0420,U070,2026-01-14 22:08:00,11,Linux_PC,India,192.0.2.74,2,0,1,32.2,31.6,2077,0,None,Normal-pattern login
+EVT0081,U071,2026-01-09 17:45:00,10,Mac_Laptop,India,192.0.2.87,0,0,0,0.0,9.6,1019,0,None,Normal-pattern login
+EVT0206,U055,2026-03-03 11:46:00,13,Windows_Laptop,India,192.0.2.29,0,0,0,0.0,10.3,541,0,None,Normal-pattern login
+EVT0035,U048,2026-01-30 04:06:00,8,Mac_Laptop,India,192.0.2.77,2,0,0,0.0,6.5,2337,0,None,Normal-pattern login
+EVT0264,U050,2026-03-15 09:53:00,10,iPhone,India,192.0.2.58,1,0,1,3.2,4.4,375,0,None,Normal-pattern login
+EVT0428,U005,2026-02-26 03:01:00,10,Android_Phone,India,192.0.2.35,2,1,1,12.3,33.6,332,0,None,Normal-pattern login
+EVT0367,U005,2026-02-19 22:17:00,9,Windows_Laptop,India,192.0.2.46,2,0,0,0.0,10.9,1542,0,None,Normal-pattern login
+EVT0092,U046,2026-02-10 16:12:00,9,Linux_PC,United States,192.0.2.62,2,0,0,0.0,25.8,1895,0,None,Normal-pattern login
+EVT0340,U015,2026-03-30 08:34:00,11,Android_Phone,India,192.0.2.85,0,1,0,0.0,8.4,157,0,None,Normal-pattern login
+EVT0474,U073,2026-02-20 00:48:00,22,Windows_Laptop,Germany,198.51.100.221,1,1,1,1800.0,2.0,551,1,Unusual geographic movement,login at unusual hour; new device; IP/network change; large geographic change
+EVT0053,U013,2026-03-12 21:44:00,13,Windows_Laptop,India,192.0.2.53,0,0,0,0.0,9.4,180,0,None,Normal-pattern login
+EVT0346,U017,2026-02-12 07:39:00,7,iPhone,India,192.0.2.39,0,0,1,17.4,13.6,1442,0,None,Normal-pattern login
+EVT0265,U074,2026-01-01 19:32:00,7,Android_Phone,India,192.0.2.47,0,0,0,0.0,7.5,1945,0,None,Normal-pattern login
+EVT0242,U006,2026-02-04 09:08:00,10,Android_Phone,India,192.0.2.58,0,0,0,0.0,8.5,481,0,None,Normal-pattern login
+EVT0014,U006,2026-03-01 21:44:00,9,Mac_Laptop,India,192.0.2.20,2,0,0,0.0,10.6,1670,0,None,Normal-pattern login
+EVT0316,U053,2026-03-23 16:25:00,9,Android_Phone,United States,192.0.2.61,2,0,0,0.0,4.5,530,0,None,Normal-pattern login
+EVT0089,U071,2026-01-08 05:28:00,6,Mac_Laptop,India,192.0.2.15,2,0,1,8.0,2.1,1890,0,None,Normal-pattern login
+EVT0388,U010,2026-01-27 06:12:00,13,Android_Phone,United States,192.0.2.22,2,0,0,0.0,4.9,2160,0,None,Normal-pattern login
+EVT0274,U047,2026-01-04 11:51:00,11,Linux_PC,India,192.0.2.44,0,0,0,0.0,8.6,1963,0,None,Normal-pattern login
+EVT0167,U035,2026-01-15 02:51:00,10,Linux_PC,India,192.0.2.78,2,0,0,0.0,3.2,1807,0,None,Normal-pattern login
+EVT0329,U079,2026-01-13 22:56:00,14,Linux_PC,India,192.0.2.44,0,0,0,0.0,4.4,1836,0,None,Normal-pattern login
+EVT0493,U077,2026-01-11 02:02:00,15,iPhone,India,198.51.100.83,6,0,0,0.0,1.0,170,1,Repeated failed attempts,repeated failed attempts
+EVT0135,U035,2026-03-25 12:11:00,7,Android_Phone,India,192.0.2.79,0,1,0,0.0,15.1,988,0,None,Normal-pattern login
+EVT0307,U006,2026-03-09 21:43:00,10,Linux_PC,India,192.0.2.13,2,1,0,0.0,10.9,871,0,None,Normal-pattern login
+EVT0481,U060,2026-01-28 11:55:00,3,Mac_Laptop,India,198.51.100.97,1,0,0,0.0,8.0,1690,1,Unusual login hour,login at unusual hour
+EVT0320,U056,2026-02-13 02:02:00,7,Windows_Laptop,India,192.0.2.57,0,0,0,0.0,2.1,135,0,None,Normal-pattern login
+EVT0244,U017,2026-03-26 15:12:00,8,Linux_PC,Germany,192.0.2.52,0,0,0,0.0,6.9,1259,0,None,Normal-pattern login
+EVT0055,U058,2026-01-17 19:05:00,9,Mac_Laptop,India,192.0.2.45,1,0,0,0.0,20.9,1686,0,None,Normal-pattern login
+EVT0364,U020,2026-03-26 16:01:00,10,iPhone,India,192.0.2.66,0,0,0,0.0,12.7,828,0,None,Normal-pattern login
+EVT0051,U053,2026-03-04 09:04:00,11,Mac_Laptop,India,192.0.2.65,0,0,1,24.5,5.1,1461,0,None,Normal-pattern login
+EVT0457,U047,2026-02-17 16:02:00,2,Linux_PC,United Kingdom,198.51.100.67,1,1,1,450.0,3.0,1981,1,New device and IP change,login at unusual hour; new device; IP/network change
+EVT0175,U072,2026-03-20 17:42:00,8,Windows_Laptop,India,192.0.2.34,0,0,0,0.0,12.1,724,0,None,Normal-pattern login
+EVT0446,U078,2026-02-01 01:22:00,8,Mac_Laptop,India,192.0.2.57,0,0,1,13.1,23.9,409,0,None,Normal-pattern login
+EVT0190,U063,2026-02-08 13:31:00,11,Windows_Laptop,United States,192.0.2.83,1,0,0,0.0,2.5,902,0,None,Normal-pattern login
+EVT0497,U071,2026-02-16 02:43:00,2,Android_Phone,Germany,198.51.100.28,1,1,1,450.0,3.0,1399,1,New device and IP change,login at unusual hour; new device; IP/network change
+EVT0188,U002,2026-02-20 00:43:00,10,Linux_PC,India,192.0.2.15,1,1,0,0.0,19.7,1642,0,None,Normal-pattern login
+EVT0170,U036,2026-03-22 15:46:00,9,iPhone,India,192.0.2.69,0,1,0,0.0,31.0,777,0,None,Normal-pattern login
+EVT0059,U022,2026-03-28 17:28:00,7,iPhone,India,192.0.2.37,2,0,0,0.0,24.8,1129,0,None,Normal-pattern login
+EVT0049,U063,2026-02-18 14:52:00,10,Mac_Laptop,India,192.0.2.83,0,0,1,126.2,26.0,2373,0,None,Normal-pattern login
+EVT0345,U001,2026-02-15 22:03:00,8,iPhone,India,192.0.2.32,0,0,0,0.0,34.2,1166,0,None,Normal-pattern login
+EVT0236,U044,2026-02-02 21:03:00,10,Linux_PC,India,192.0.2.10,1,0,0,0.0,3.6,221,0,None,Normal-pattern login
+EVT0253,U057,2026-01-23 16:27:00,11,Mac_Laptop,India,192.0.2.13,0,0,0,0.0,4.5,2078,0,None,Normal-pattern login
+EVT0022,U041,2026-02-28 19:40:00,8,Mac_Laptop,India,192.0.2.60,1,0,0,0.0,14.4,132,0,None,Normal-pattern login
+EVT0314,U056,2026-01-03 06:55:00,12,Windows_Laptop,India,192.0.2.24,0,0,0,0.0,3.1,1528,0,None,Normal-pattern login
+EVT0460,U071,2026-02-16 20:28:00,3,Mac_Laptop,Singapore,198.51.100.166,5,1,1,900.0,2.0,1029,1,Multiple risk signals,login at unusual hour; new device; IP/network change; large geographic change; repeated failed attempts
+EVT0161,U014,2026-03-28 17:11:00,11,Android_Phone,United States,192.0.2.86,0,0,0,0.0,15.7,968,0,None,Normal-pattern login
+EVT0277,U010,2026-03-30 22:35:00,10,Mac_Laptop,India,192.0.2.38,1,0,0,0.0,1.1,1076,0,None,Normal-pattern login
+EVT0444,U005,2026-02-22 01:36:00,6,Mac_Laptop,India,192.0.2.56,0,0,0,0.0,1.7,1134,0,None,Normal-pattern login
+EVT0192,U024,2026-02-14 13:06:00,9,Windows_Laptop,India,192.0.2.71,0,0,0,0.0,5.5,2201,0,None,Normal-pattern login
+EVT0386,U024,2026-03-16 17:48:00,11,Mac_Laptop,India,192.0.2.72,0,0,0,0.0,45.7,1733,0,None,Normal-pattern login
+EVT0294,U012,2026-02-12 10:07:00,10,Mac_Laptop,India,192.0.2.86,1,0,0,0.0,24.1,673,0,None,Normal-pattern login
+EVT0414,U059,2026-03-28 15:38:00,11,Windows_Laptop,India,192.0.2.73,2,0,0,0.0,11.7,2310,0,None,Normal-pattern login
+EVT0344,U018,2026-01-28 11:01:00,9,Android_Phone,India,192.0.2.25,0,0,0,0.0,16.4,524,0,None,Normal-pattern login
+EVT0258,U080,2026-02-15 03:31:00,9,Mac_Laptop,India,192.0.2.84,0,0,1,12.0,5.3,2497,0,None,Normal-pattern login
+EVT0309,U014,2026-03-25 01:43:00,13,iPhone,India,192.0.2.66,2,0,1,16.6,10.3,229,0,None,Normal-pattern login
+EVT0150,U044,2026-01-24 16:23:00,11,iPhone,India,192.0.2.63,0,0,0,0.0,1.6,2399,0,None,Normal-pattern login
+EVT0131,U058,2026-01-11 12:00:00,12,Mac_Laptop,India,192.0.2.70,0,0,0,0.0,12.3,1600,0,None,Normal-pattern login
+EVT0152,U007,2026-03-23 11:32:00,12,Android_Phone,India,192.0.2.18,0,0,1,21.0,5.2,2383,0,None,Normal-pattern login
+EVT0360,U023,2026-03-16 11:39:00,10,Linux_PC,India,192.0.2.19,0,1,1,5.7,9.0,1968,0,None,Normal-pattern login
+EVT0100,U043,2026-02-10 16:07:00,10,Android_Phone,United States,192.0.2.45,0,0,0,0.0,3.6,48,0,None,Normal-pattern login
+EVT0373,U011,2026-03-24 09:35:00,9,Linux_PC,India,192.0.2.15,1,0,1,9.4,16.2,2007,0,None,Normal-pattern login
+EVT0088,U070,2026-03-09 04:12:00,9,Windows_Laptop,United States,192.0.2.84,1,0,1,35.9,2.2,2145,0,None,Normal-pattern login
+EVT0459,U047,2026-02-08 09:09:00,4,Linux_PC,United States,198.51.100.156,1,1,1,1800.0,2.0,1117,1,Unusual geographic movement,login at unusual hour; new device; IP/network change; large geographic change
+EVT0331,U044,2026-01-26 18:53:00,10,Android_Phone,India,192.0.2.28,0,0,0,0.0,4.1,357,0,None,Normal-pattern login
+EVT0215,U061,2026-03-29 11:55:00,9,Linux_PC,India,192.0.2.45,0,0,0,0.0,5.2,1902,0,None,Normal-pattern login
+EVT0467,U016,2026-01-29 00:55:00,22,Linux_PC,United States,198.51.100.49,1,1,1,450.0,3.0,281,1,New device and IP change,login at unusual hour; new device; IP/network change
+EVT0122,U004,2026-02-16 18:44:00,12,Windows_Laptop,India,192.0.2.70,2,0,0,0.0,17.1,305,0,None,Normal-pattern login
+EVT0500,U051,2026-02-09 15:30:00,2,Android_Phone,United States,198.51.100.213,5,1,1,900.0,2.0,1309,1,Multiple risk signals,login at unusual hour; new device; IP/network change; large geographic change; repeated failed attempts
+EVT0021,U052,2026-03-02 00:43:00,10,Android_Phone,India,192.0.2.82,0,0,0,0.0,26.6,263,0,None,Normal-pattern login
+EVT0189,U007,2026-01-11 23:23:00,13,Linux_PC,India,192.0.2.26,2,0,0,0.0,18.2,469,0,None,Normal-pattern login
+EVT0072,U041,2026-01-19 04:07:00,9,Mac_Laptop,India,192.0.2.26,2,0,0,0.0,14.3,119,0,None,Normal-pattern login
+EVT0107,U033,2026-03-08 22:06:00,11,Windows_Laptop,India,192.0.2.10,1,0,1,20.0,23.6,607,0,None,Normal-pattern login
+EVT0271,U005,2026-02-06 15:37:00,7,Linux_PC,India,192.0.2.26,0,0,0,0.0,8.6,553,0,None,Normal-pattern login
+EVT0349,U056,2026-01-11 09:24:00,14,Windows_Laptop,India,192.0.2.19,0,0,0,0.0,6.4,1139,0,None,Normal-pattern login
+EVT0436,U055,2026-02-21 17:49:00,10,Windows_Laptop,India,192.0.2.33,0,0,0,0.0,45.5,876,0,None,Normal-pattern login
+EVT0103,U023,2026-01-15 04:40:00,14,Linux_PC,Germany,192.0.2.43,0,0,1,1.1,5.3,2409,0,None,Normal-pattern login
